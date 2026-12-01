@@ -1,11 +1,18 @@
-# editor stuff
-*.swp
-
 # Ignore all Python scripts in the root folder
 /*.py
 
 # Allow Python scripts in subfolders
 !/*/
 
+# hide the cookies values
+cookies.json
+
+# editor stuff
+*.swp
+
 # Hide my test cases
 example*.txt
+
+# Get rid of virtualenv
+.venv/
+

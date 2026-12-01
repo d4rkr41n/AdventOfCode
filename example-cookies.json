@@ -1,0 +1,9 @@
+cookies = {
+  "session":"<REPLACE ME>",
+  "Domain":".adventofcode.com",
+  "HostOnly":"false",
+  "HttpOnly":"true",
+  "Path":"/",
+  "SameSite":"None",
+  "Secure":"true"
+}
