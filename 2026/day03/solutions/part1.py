@@ -1,8 +1,8 @@
 with open("../input.txt", "r") as fp:
-  data = fp.read().strip().split('\n')
+    grid = fp.read().strip().splitlines()
 
-maxR = len(data)
-maxC = len(data[0])
+maxR = len(grid)
+maxC = len(grid[0])
 
 def checkSquare(r,c,spacing):
     # Out of bounds
@@ -11,18 +11,18 @@ def checkSquare(r,c,spacing):
     if c + spacing >= maxC:
         return 0
     # Check other corners
-    if data[r][c+spacing] == '.':
+    if grid[r][c+spacing] == '.':
         return 0
-    if data[r+spacing][c] == '.':
+    if grid[r+spacing][c] == '.':
         return 0
-    if data[r+spacing][c+spacing] == '.':
+    if grid[r+spacing][c+spacing] == '.':
         return 0
     return 1
 
 
 
 squares = 0
-for r, row in enumerate(data):
+for r, row in enumerate(grid):
     for c, column in enumerate(row):
         # if square then check for squares till the end of row then check offsets
         if column == '#':
